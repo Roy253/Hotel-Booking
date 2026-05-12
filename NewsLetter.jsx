@@ -1,0 +1,44 @@
+import React from 'react'
+import { assets } from '../assets/assets'
+import Title from './Title'
+
+const NewsLetter = () => {
+  return (
+    <div className="flex flex-col items-center max-w-5xl lg:w-full rounded-2xl px-4 py-12 md:py-16 mx-2 lg:mx-auto my-30 bg-gray-900 text-white">
+
+    <Title
+      title="Get Our Newsletter"
+      subtitle="Get the latest updates, exclusive offers, and travel inspiration delivered straight to your inbox."
+    />
+
+      <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-8 w-full max-w-2xl">
+
+        <input
+          type="email"
+          className="bg-white/10 px-4 py-3 border border-white/20 rounded-lg outline-none w-full placeholder-gray-400"
+          placeholder="Enter your email"
+        />
+
+        <button className="flex items-center justify-center gap-2 group bg-black hover:bg-white hover:text-black px-6 py-3 rounded-lg transition-all duration-300 active:scale-95">
+
+          Subscribe
+
+          <img
+            src={assets.arrowIcon}
+            alt="arrow-icon"
+            className="w-3.5 h-3.5 group-hover:translate-x-1 transition-all"
+          />
+
+        </button>
+
+      </div>
+
+      <p className="text-gray-500 mt-6 text-xs text-center">
+        By subscribing, you agree to our Privacy Policy and consent to receive updates.
+      </p>
+
+    </div>
+  )
+}
+
+export default NewsLetter
